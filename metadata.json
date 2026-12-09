@@ -1,0 +1,6 @@
+{
+  "name": "ONE MENU — Конструктор QR-меню",
+  "description": "Весь вкус заведения в одном QR. Конструктор цифрового меню для кафе и ресторанов: быстрое управление ценами и стоп-листом, генератор QR-кода и удобное мобильное меню для гостей.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
